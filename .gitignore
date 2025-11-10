@@ -1,0 +1,37 @@
+# --- OS / Editor artifacts ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# --- Python build artifacts ---
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+pip-wheel-metadata/
+
+# --- Virtual environments & tooling ---
+.venv/
+venv/
+env/
+.python-version
+.mypy_cache/
+.pytest_cache/
+.coverage*
+htmlcov/
+.cache/
+
+# --- Environment files ---
+.env
+.env.*
+*.env
+
+# --- Data / local outputs ---
+*.csv
+*.tsv
